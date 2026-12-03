@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOULPAD - A Notepad That Cares</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <h1>SOULPAD</h1>
+    <p class="tag">A notepad that cares</p>
+    <button id="newSheetBtn">+ New Sheet</button>
+    <div id="sheetList"></div>
+    <div class="ai-box">
+      <h3>Your AI Companion</h3>
+      <input id="askInput" placeholder="Ask me anything...">
+      <button id="askBtn">Ask AI</button>
+      <button id="ideaBtn">Generate An Idea</button>
+      <button id="consoleBtn">Console Me</button>
+      <button id="therapyBtn">Therapist Mode</button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="topbar">
+      <button id="speakBtn">Speak Note</button>
+      <button id="remindBtn">Remind Me</button>
+    </div>
+
+    <div class="emoji-picker">
+      <p>How do you feel right now? Tap one:</p>
+      <div id="emojiBar">
+        <button data-mood="😭">😭</button><button data-mood="💔">💔</button><button data-mood="🕸️">🕸️</button><button data-mood="❤️">❤️</button><button data-mood="🌚">🌚</button><button data-mood="🙇">🙇</button><button data-mood="🙏">🙏</button><button data-mood="😊">😊</button><button data-mood="😑">😑</button><button data-mood="😹">😹</button><button data-mood="🥲">🥲</button><button data-mood="🤔">🤔</button><button data-mood="😓">😓</button><button data-mood="😔">😔</button><button data-mood="🌹">🌹</button><button data-mood="🔙">🔙</button><button data-mood="🥱">🥱</button><button data-mood="😐">😐</button><button data-mood="😂">😂</button><button data-mood="🤭">🤭</button><button data-mood="🙃">🙃</button><button data-mood="😒">😒</button><button data-mood="🤑">🤑</button><button data-mood="😁">😁</button><button data-mood="😘">😘</button><button data-mood="😎">😎</button><button data-mood="💋">💋</button><button data-mood="👌">👌</button><button data-mood="🥰">🥰</button><button data-mood="🤣">🤣</button><button data-mood="♂️">♂️</button><button data-mood="🛏️">🛏️</button><button data-mood="🦝">🦝</button><button data-mood="😉">😉</button><button data-mood="🍁">🍁</button><button data-mood="❤️‍🩹">❤️‍🩹</button><button data-mood="🥹">🥹</button><button data-mood="😮‍💨">😮‍💨</button><button data-mood="🙂">🙂</button><button data-mood="😝">😝</button><button data-mood="🫠">🫠</button><button data-mood="🫣">🫣</button><button data-mood="🫩">🫩</button><button data-mood="🙂‍↕️">🙂‍↕️</button><button data-mood="😌">😌</button><button data-mood="❣️">❣️</button><button data-mood="🙂‍↔️">🙂‍↔️</button><button data-mood="🫡">🫡</button><button data-mood="😛">😛</button><button data-mood="🤌">🤌</button><button data-mood="🤰🏿">🤰🏿</button><button data-mood="😜">😜</button><button data-mood="😢">😢</button><button data-mood="😩">😩</button><button data-mood="😅">😅</button><button data-mood="🙌🏽">🙌🏽</button><button data-mood="🤮">🤮</button><button data-mood="🤢">🤢</button><button data-mood="🇵🇦">🇵🇦</button><button data-mood="🇳🇺">🇳🇺</button><button data-mood="🫴">🫴</button><button data-mood="😮">😮</button><button data-mood="🤣">🤣</button><button data-mood="🖤">🖤</button><button data-mood="🤧">🤧</button><button data-mood="😳">😳</button>
+      </div>
+      <p id="selectedMood">Selected: 😊</p>
+    </div>
+
+    <input id="noteTitle" placeholder="Title of your note...">
+    <textarea id="noteText" placeholder="Write what is on your mind... I am listening..."></textarea>
+
+    <div class="meta">
+      <label>Rate this day:
+        <select id="rating">
+          <option value="⭐">⭐</option>
+          <option value="⭐⭐">⭐⭐</option>
+          <option value="⭐⭐⭐">⭐⭐⭐</option>
+          <option value="⭐⭐⭐⭐">⭐⭐⭐⭐</option>
+          <option value="⭐⭐⭐⭐⭐">⭐⭐⭐⭐⭐</option>
+        </select>
+      </label>
+      <span id="saveStatus">Saved just now</span>
+      <button id="saveBtn">Save Note</button>
+    </div>
+
+    <div class="adage" id="adageBox">✨ "No matter how dark the night is, the morning will still come."</div>
+    <div class="ai-reply" id="aiReply">AI: I am here. How was your day today? Tell me honestly.</div>
+
+    <div class="history-box">
+      <div class="history-head">
+        <h3>Chat History</h3>
+        <button id="clearHistoryBtn">Clear History</button>
+      </div>
+      <div id="chatHistory"></div>
+    </div>
+  </main>
+</div>
+<script src="script.js"></script>
+</body>
+  </html>
